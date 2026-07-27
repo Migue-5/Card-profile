@@ -1,0 +1,68 @@
+/* * {
+  padding: 0;
+  border: 0;
+} */
+
+body {
+  background-color: #0ea5e9;
+}
+
+/* El contenedor de la tarjeta */
+.card-container {
+  display: flex; /* Activa el superpoder de Flexbox */
+  flex-direction: column; /* Apila los elementos uno debajo del otro */
+  align-items: center; /* ¡Esta es la magia! Centra todo horizontalmente dentro del contenedor */
+  border-radius: 30px;
+  align-content: center;
+  padding: 30px;
+  max-width: 400px; /* Evita que la tarjeta se estire horizontalmente por toda la pantalla */
+  margin: 50px auto; /* Centra la tarjeta horizontalmente en la página */
+  text-align: center; /* Centra todos los textos, el botón y la imagen automáticamente */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Una sombra suave para darle profundidad (efecto 3D) */
+  transition: all 0.5s ease; /* Hace que el cambio de color de claro a oscuro no sea brusco, sino una animación suave */
+}
+
+/* Para que la imagen de perfil parezca un avatar real */
+.card-container img {
+  width: 120px; /*tamaño a los lados*/
+  height: 120px; /*tamaño para abajo*/
+  border-radius: 50%; /* Hace la foto completamente redonda */
+  object-fit: cover; /*evita que se estire la foto*/
+  margin-bottom: 15px;
+}
+
+/* El botón flotante o de cambio de tema */
+.card-container button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 20px; /* Separa el botón del contenido de la tarjeta */
+}
+
+/* estilo a la lista */
+.card-container ul {
+  list-style: none; /* ¡Fuera puntito! */
+  padding: 0; /* Quita el espacio que la lista trae por defecto a la izquierda */
+  margin: 0;
+}
+
+/* cambio de tema */
+.dark-mode {
+  background-color: #111827;
+  color: #e2e8f0;
+}
+
+.light-mode {
+  background-color: #e2e8f0;
+}
+
+/*  */
+/*  */
+/*  */
+/* app principal */
+.container-app {
+  display: flex;
+  gap: 1px;
+}
